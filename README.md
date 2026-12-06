@@ -36,7 +36,7 @@
 ## 설치
 
 1. [최신 릴리스](../../releases/latest)에서 `Chat-to-NAI-<버전>.apk`를 받아 설치해요. "출처를 알 수 없는 앱" 설치를 묻으면 허용해요.
-2. 설정에서 NovelAI API 토큰과 글 분석용 LLM 키를 넣어요. 글 분석은 기본으로 Vercel AI Gateway의 Qwen 4를 써서, [vercel.com](https://vercel.com) → AI Gateway → API Keys에서 만든 키만 넣으면 돼요.
+2. 설정에서 NovelAI API 토큰과 글 분석용 LLM 키를 넣어요. 글 분석은 기본으로 Vercel AI Gateway 무료 모델 중에서 가장 성능이 좋은 Qwen 4를 써요. [vercel.com](https://vercel.com) → AI Gateway → API Keys에서 만든 키만 넣으면 돼요. 원하는 모델을 사용해도 괜찮아요. (Vercel.com에서 카드 등록만 하면 금액을 결제하지 않더라도 매달 무료 모델용 5달러 크레딧을 줘요. 이 앱을 수천번 사용하더라도 1달러도 안들어요) 
 
 업데이트는 새 APK를 그대로 덮어 설치하면 되고, 설정과 쓰던 글은 남아요.
 
