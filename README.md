@@ -2,7 +2,7 @@
 
 <p align="center"><img src="images/examples-v3.jpg" alt="완성본 예시: 주식 폭락, 마라톤, 노트북에 쏟은 커피"></p>
 
-<p align="center"><a href="../../releases/latest"><b> 최신 버전 받기 (APK)</b></a></p>
+<p align="center"><a href="../../releases/latest"><img src="images/download.png" width="270" alt="최신 버전 받기 (Android APK)"></a></p>
 
 ## 이렇게 만들어요
 
