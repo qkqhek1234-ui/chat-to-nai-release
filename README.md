@@ -44,7 +44,7 @@
 
 1. [최신 릴리스](../../releases/latest)에서 `Chat-to-NAI-<버전>.apk`를 받아 설치해요. "출처를 알 수 없는 앱" 설치를 묻으면 허용해요.
 2. [vercel.com](https://vercel.com) → AI Gateway → API Keys에서 키를 만들어요.
-3. 앱 설정에서 NovelAI API 키와 글 분석 LLM 키를 넣으면 끝이에요. 글 분석은 기본으로 Qwen 4를 써요. 무료 크레딧 모델 몇 가지를 직접 비교해서 고른 모델이에요. 성능이 떨어지더라도 중국모델을 사용하고 싶지 않으면 thinkingmachines/inkling-2-mini 를 활용하세요. (모델에 그대로 붙여넣기)
+3. 앱 설정에서 NovelAI API 키와 글 분석 LLM 키를 넣으면 끝이에요. 글 분석은 기본으로 Qwen4를 써요. 무료 크레딧 모델 몇 가지를 직접 비교해서 고른 모델이에요. 성능이 떨어지더라도 중국모델을 사용하고 싶지 않으면 thinkingmachines/inkling-2-mini 를 활용하세요. (모델에 그대로 붙여넣기)
 
 무료 모델은 1분에 5번까지 부를 수 있어서, 연달아 만들면 잠깐 기다려야 할 수 있어요.
 
