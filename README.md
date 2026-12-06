@@ -36,7 +36,7 @@
 ## 필요한 것
 
 - **NovelAI 구독과 API 키:** 기본 설정은 Opus 무료 범위에 맞춰져 있어요. 레퍼런스 사진은 장당 5 Anlas가 들어요.
-- **Vercel AI Gateway API 키 (글 분석용):** vercel.com에서 카드만 등록하면 결제하지 않아도 매달 5달러 크레딧을 줘요. 이 앱은 글 하나에 1원도 안 들어서 5달러면 수천 번 넘게 쓸 수 있어요. 다른 OpenAI 호환 LLM으로 바꿔도 돼요. 중국 모델이 싫다면 `thinkingmachines/inkling-2-mini`를 써도 돼요.
+- **Vercel AI Gateway API 키 (글 분석용):** vercel.com에서 카드만 등록하면 결제하지 않아도 매달 5달러 크레딧을 줘요. 이 앱은 글 하나에 1원도 안 들어서 5달러면 수천 번 넘게 쓸 수 있어요. 다른 OpenAI 호환 LLM으로 바꿔도 돼요.
 
 키는 기기 안에 암호화해 저장하고 NovelAI와 설정한 LLM 주소로만 보내요.
 
