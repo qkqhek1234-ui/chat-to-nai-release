@@ -1,14 +1,12 @@
 <p align="center"><img src="images/banner.png" alt="Chat to NAI: 글을 쓰면, 그 글에 맞는 짤을 그려 주는 앱. 글을 읽고 장면과 말풍선 한마디를 정해 NovelAI로 그리고, 그림과 본문을 한 장으로 합쳐 저장해요."></p>
 
-<p align="center"><img src="images/examples.jpg" alt="완성본 예시: 주식 폭락, 헬스장, 마라톤, 노트북에 쏟은 커피"></p>
+<p align="center"><img src="images/examples.jpg" alt="완성본 예시: 주식 폭락, 마라톤, 노트북에 쏟은 커피"></p>
 
 <p align="center"><a href="../../releases/latest"><b> 최신 버전 받기 (APK)</b></a></p>
 
 ## 이렇게 만들어요
 
-| ① 글 쓰고 캐릭터 고르기 | ② 그림이 나와요 | ③ 완성본 저장 |
-|:---:|:---:|:---:|
-| <img src="images/step1.jpg" width="260"> | <img src="images/step2.jpg" width="260"> | <img src="images/step3.jpg" width="260"> |
+<p align="center"><img src="images/steps.webp" alt="① 글 쓰기: 본문을 쓰고 캐릭터를 고른다 ② 그림 생성: 말풍선 대사가 들어간 그림이 나온다 ③ 완성본 저장: 그림 아래 본문을 붙여 한 장으로 저장"></p>
 
 ## 기능
 
