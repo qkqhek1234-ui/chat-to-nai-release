@@ -1,0 +1,34 @@
+# Lives only on the `upload` branch of chat-to-nai-release, pushed there by release/publish.sh in chat-to-nai.
+# A push to `upload` (VERSION, notes.md, Chat-to-NAI-<VERSION>.apk) becomes the GitHub release v<VERSION>,
+# tagged on main. The upload branch is a single commit that is replaced each time.
+name: Release from upload branch
+
+on:
+  push:
+    branches: [upload]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v="$(tr -d '[:space:]' < VERSION)"
+          apk="Chat-to-NAI-$v.apk"
+          test -f "$apk" || { echo "missing $apk"; exit 1; }
+          test -f notes.md || { echo "missing notes.md"; exit 1; }
+          if gh release view "v$v" > /dev/null 2>&1; then echo "v$v already exists, nothing done"; exit 1; fi
+          gh release create "v$v" "$apk" --target main --title "Chat to NAI $v" --notes-file notes.md
