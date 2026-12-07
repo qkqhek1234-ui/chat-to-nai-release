@@ -54,12 +54,12 @@ NAI가 말풍선 글자를 깨뜨렸거나 불필요한 효과음이 들어갔�
 ### 두 명이 나오는 그림
 왼쪽·오른쪽 인물을 따로 골라요. 누가 말할지는 상황에 맞춰 정해요.
 
-<p align="center"><img src="images/duo.jpg" width="520" alt="두 명 예시: 룸메가 내 푸딩 먹고 모른 척함"></p>
+<p align="center"><img src="images/duo.jpg" width="620" alt="두 명 예시: 유우카와 노아 영수증"></p>
 
 ### 후보 최대 3장
 같은 장면을 3장까지 뽑아 마음에 드는 걸 완성본에 써요.
 
-<p align="center"><img src="images/candidates.jpg" width="600" alt="같은 장면의 후보 3장"></p>
+<p align="center"><img src="images/candidates.jpg" width="680" alt="같은 장면의 후보 3장: 아리스"></p>
 
 ### 그 밖에
 - **히스토리 자동 보관:** 최근 30건의 글·캐릭터·참고 사진·결과를 자동 저장해요. 이전 기록을 열면 당시 설정까지 함께 복원돼요.
