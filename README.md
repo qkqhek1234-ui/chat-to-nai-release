@@ -51,6 +51,8 @@ NAI가 말풍선 글자를 깨뜨렸거나 불필요한 효과음이 들어갔�
 
 <p align="center"><img src="images/parody.jpg" width="680" alt="사진 구도 패러디 예시: 고토 히토리"></p>
 
+<p align="center"><img src="images/reference.jpg" width="680" alt="사진 레퍼런스 반영 예시: 내가 바로 치타다"></p>
+
 ### 두 명이 나오는 그림
 왼쪽·오른쪽 인물을 따로 골라요. 누가 말할지는 상황에 맞춰 정해요.
 
